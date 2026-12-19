@@ -37,11 +37,9 @@ find_package(directx-headers CONFIG REQUIRED)
 
 target_link_libraries(Stealthometer PRIVATE
 	ZHMModSDK
-	ImGui
 	stealthometer::rc
 	Microsoft::DirectX-Guids
 	Microsoft::DirectX-Headers
-	implot
 )
 
 install(TARGETS Stealthometer
